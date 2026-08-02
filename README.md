@@ -1,6 +1,6 @@
-# Vital Signs Monitor — App Mobile (PFE SI002)
+# Vital Signs Monitor — App Mobile 
 
-Application Flutter du dashboard de monitoring — développée en parallèle de l'arrivée du matériel STM32, avec des données simulées (`MockDataService`).
+Application Flutter du dashboard de monitoring —s (`MockDataService`).
 
 ## Démarrage
 
