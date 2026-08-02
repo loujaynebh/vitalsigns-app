@@ -1,0 +1,35 @@
+name: vitalsigns_app
+description: Vital Signs Monitor - Real-Time Arrhythmia Detection Dashboard (PFE SI002)
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # State management
+  provider: ^6.1.2
+
+  # Charts (ECG waveform + HR trend)
+  fl_chart: ^0.68.0
+
+  # Networking (ThingSpeak REST API)
+  http: ^1.2.1
+
+  # Local notifications (bradycardia/tachycardia alerts)
+  flutter_local_notifications: ^17.2.2
+
+  # Formatting dates/times
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
